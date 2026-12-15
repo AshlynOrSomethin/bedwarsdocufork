@@ -11,15 +11,15 @@ const config = {
   favicon: 'img/logo.png',
 
   // Set the production url of your site here
-  url: 'https://docs.tomkeuper.com',
+  url: 'https://bedwars.pulsar.ltd',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
+  organizationName: 'AshlynOrSomethin',
+  projectName: 'bedwarsdocufork',
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
@@ -42,7 +42,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/tomkeuper/Documentation/edit/development/',
+            'https://github.com/AshlynOrSomethin/bedwarsdocufork/edit/development/',
         },
         /* blog: {
           showReadingTime: true,

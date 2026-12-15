@@ -26,16 +26,12 @@ This command generates static content into the `build` directory and can be serv
 
 ### Deployment
 
-Using SSH:
+The `production` branch is deployed to GitHub Pages by GitHub Actions. To publish
+a release, push or merge changes to `production`; the workflow builds the site
+and publishes the `build` directory. You can also start the workflow manually
+from the Actions tab by selecting the `production` branch.
 
-```
-$ USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+The site uses the custom domain `bedwars.pulsar.ltd`. In Cloudflare, create a
+`CNAME` record for `bedwars` pointing to `ashlynorsomethin.github.io`. Once the
+Pages deployment is enabled, confirm the custom domain in the repository's
+Pages settings and wait for its HTTPS certificate to be issued.
